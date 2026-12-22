@@ -1,0 +1,74 @@
+:root {
+  --color-background: #0F172B;
+  --color-blue-gray: #324155;
+  --color-panel: #1E293C;
+  --color-turquoise: #4FB9EB;
+  --color-orange: #f19e21;
+  --color-border: #4d596d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  font-family: 'Roboto', sans-serif;
+}
+
+.garage-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+
+  border-radius: 10px;
+}
+
+h1 {
+  font-size: 24px;
+  color: var(--color-turquoise);
+  margin: 0 0 16px;
+}
+
+.garage-floor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  
+  width: 100%;
+  padding: 16px 32px;
+  
+  background-color: var(--color-panel);
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.parking-spot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Satte först widht på 160px och height på 80px */
+  /* Men så kom att jag kan använda mig av flex XD */
+  /* Vilket innebär att parkeringsplatserna kan växa i storlek */
+  /* Suckar och tar fram plånboken för parkeringsboten */
+  flex: 1 1 160px;
+  padding: 12px 0px;
+
+  background-color: var(--color-blue-gray);
+  border: 2px dashed var(--color-orange);
+  border-radius: 12px;
+}
+
+.car {
+  font-size: 42px;
+}
