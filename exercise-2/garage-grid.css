@@ -1,0 +1,98 @@
+:root {
+  --color-background: #0F172B;
+  --color-blue-gray: #324155;
+  --color-bluegray-border: #778394;
+  --color-panel: #1E293C;
+  --color-border: #4d596d;
+  --color-lane: #d7dce4;
+  --color-dark-purple: #401e66;
+  --color-light-purple: #962bc0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-background);
+  font-family: 'Roboto', sans-serif;
+}
+
+.garage-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+
+  border-radius: 10px;
+}
+
+h1 {
+  font-size: 24px;
+  color: var(--color-light-purple);
+  margin: 0 0 16px;
+}
+
+.grid-garage {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  grid-template-rows: repeat(3, 1fr);
+
+  justify-content: space-between;
+  gap: 10px;
+  
+  width: 100%;
+  padding: 16px;
+  
+  background-color: var(--color-panel);
+  border: 2px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.roadway {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: var(--color-lane);
+  grid-column: 2;
+  grid-row: 1 / span 3;
+
+  background-color: var(--color-background);
+  border-left: 2px dotted var(--color-lane);
+  border-right: 2px dotted var(--color-lane);
+}
+
+.parking-spot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  flex: 1 1 160px;
+  padding: 12px 0px;
+
+  border: 2px solid var(--color-bluegray-border);
+  border-radius: 12px;
+  font-size: 36px;
+}
+
+.spot-1,
+.spot-2,
+.spot-3,
+.spot-4 {
+  background-color: var(--color-blue-gray);
+}
+
+.vip-limo {
+  grid-column: 3;
+  grid-row: 2 / span 2;
+  background-color: var(--color-dark-purple);
+  border: 2px solid var(--color-light-purple);
+}
