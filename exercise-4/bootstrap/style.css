@@ -1,0 +1,48 @@
+:root {
+  --accent: rgb(255, 196, 0);
+  --bs-dark-rgb: 31, 35, 40;
+  --bg-nav: rgb(52, 55, 58);
+  --nav-dark: rgb(24, 28, 32);       
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: 'Roboto', sans-serif;
+}
+
+.card {
+--bs-card-border-width: none;
+}
+
+nav {
+  background-color: var(--bg-nav);
+}
+
+.nav-pills {
+  --bs-nav-pills-link-active-bg: var(--accent);
+  --bs-nav-pills-link-active-color: var(--nav-dark);
+}
+
+.nav-pills .active {
+  --bs-nav-link-font-weight: 700;
+  --bs-nav-link-border: none;
+}
+
+.nav-pills .nav-link:not(.active):hover {
+  background-color: #3A4048;
+  transition: ease-in;
+}
+
+.nav-pills .nav-link:focus-visible {
+  box-shadow: 0 0 0 .25rem rgba(255, 196, 0, 0.658) ;
+}
+
+.nav-pills .nav-link:not(.active):focus-visible {
+  box-shadow: 0 0 0 .25rem var(--nav-dark);
+}
