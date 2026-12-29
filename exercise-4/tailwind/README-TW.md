@@ -1,10 +1,10 @@
 ## Tailwind
 
-Versionen är byggd med Tailwind CSS 4 via webbläsarskriptet, utan byggsteg. Egna färger och typsnitt definieras med `@theme` i `<head>`.
+Versionen är byggd med Tailwind CSS 4 via webbläsarskriptet.
 
 - Layouten använder flexbox och grid med utility-klasser.
 - Dialogen är HTML-elementet `<dialog>`, som öppnas med `showModal()`.
-- Webbläsarskriptet är avsett för utveckling. I produktion bör CSS:en byggas med Tailwind CLI eller Vite.
+- Webbläsarskriptet är avsett för utveckling.
 
 Öppna HTML-filen i en webbläsare för att köra sidan.
 
